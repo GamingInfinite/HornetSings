@@ -36,7 +36,6 @@
         <PackageReference Include="Hamunii.BepInEx.AutoPlugin" Version="2.1.0" PrivateAssets="all" />
         <PackageReference Include="Microsoft.Unity.Analyzers" Version="1.26.0" PrivateAssets="all" />
         <PackageReference Include="Needleforge" Version="0.8.1" />
-        <PackageReference Include="Silksong.FsmUtil" Version="0.3.16" />
         <PackageReference Include="TuneWeaver" Version="0.1.0" />
         <PackageReference
                 Include="UnityEngine.Modules"
