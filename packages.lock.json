@@ -42,28 +42,28 @@
       },
       "Needleforge": {
         "type": "Direct",
-        "requested": "[0.8.1, )",
-        "resolved": "0.8.1",
-        "contentHash": "RNyard9RbPMOiOd2fB/4KFAcsC8QOhKUQKFrH0zYvkzPCBeYrMSPLh19oESMlN8qdtiqr8WdS+ICV97sVAcwog==",
+        "requested": "[0.11.0, )",
+        "resolved": "0.11.0",
+        "contentHash": "kODS3TBAMrncqa4BTNaRcn4OFeHnS56Gve3e3nXh4d7L8tjMXBjPMaxPwbHmzfewqlzVEsqBx7x5+0oLyhw+uw==",
         "dependencies": {
           "BepInEx.Core": "5.4.21",
           "HarmonyX": "2.9.0",
-          "Silksong.FsmUtil": "0.3.13",
-          "Silksong.PrepatcherPlugin": "1.3.0",
-          "UnityEngine.Modules": "6000.0.50"
+          "Silksong.FsmUtil": "0.3.17",
+          "Silksong.PrepatcherPlugin": "1.4.0",
+          "UnityEngine.Modules": "6000.0.61"
         }
       },
       "Silksong.GameLibs": {
         "type": "Direct",
         "requested": "[*-*, )",
-        "resolved": "1.2.0-silksong1.0.29315",
-        "contentHash": "MwcUC0FMUn7aCwYHWgQegOBxNGgNBDie9nfg0GeodqbnfrHOjUZ06sZjq+0Iiz9/WBL8yd511YZujFS91FgVMw=="
+        "resolved": "1.2.0-silksong1.1.33339",
+        "contentHash": "mgoSlRO4Tsd622xwqGG/NapeSpVV+I3Fs2AwGuslqu8otZuUdhqFygrc/eZqRboGnBsM0+ApxqHi5ldT821yIg=="
       },
       "TuneWeaver": {
         "type": "Direct",
-        "requested": "[0.1.0, )",
-        "resolved": "0.1.0",
-        "contentHash": "ioLZBGjy/pigQm35KQ+TLrwk/CZII08Yz1CsdUFiFN67KU1pz01P8nLIrkYBytbrv3+/CIKjj5cSPiq9XAl6kA==",
+        "requested": "[0.1.1, )",
+        "resolved": "0.1.1",
+        "contentHash": "q61AafaF0xXxJVC5smBHvYNOFImypQuJjn8+Dorfm3oX0OwBJsDwOT/uHeyy3pMWsAnxPdARCHGYgu7V72lEqg==",
         "dependencies": {
           "BepInEx.Core": "5.4.21",
           "HarmonyX": "2.9.0",
@@ -73,9 +73,9 @@
       },
       "UnityEngine.Modules": {
         "type": "Direct",
-        "requested": "[6000.0.50, )",
-        "resolved": "6000.0.50",
-        "contentHash": "hEFz1r4NGzeYXPY2yPh+/btcnwVB6EnEeRjDMCVNi19PD7VvRMvJeu46x1dNH9jYkT0B/ZXuyMBYiuI7YlRnKw=="
+        "requested": "[6000.0.61, )",
+        "resolved": "6000.0.61",
+        "contentHash": "+F5WvEBlcGPOvrDVLhMa/7QI0YK3Xv4epxPWVWuHoBTyqjekloDqSNp8029OaZk7iEdq3ZI9Uf72Ixl7yRfoIw=="
       },
       "BepInEx.BaseLib": {
         "type": "Transitive",
@@ -128,8 +128,8 @@
       },
       "Silksong.FsmUtil": {
         "type": "Transitive",
-        "resolved": "0.3.16",
-        "contentHash": "womtQzOnW1UOHrqc+QSWANoJ5X55M7FmpLq8k9parVoOzpYikAOyf7d1Z5jmA/B1SVnk9HeUnQ3qzOhPjkFHLQ==",
+        "resolved": "0.3.17",
+        "contentHash": "HECDgw7bkEyZS1rK5EtW9ZA4i2xBQZnBmnAzwHS9C2s/yxJpkCtgo71UMyhgQtJW5XFX5msBS9AgiHgzMEf5RA==",
         "dependencies": {
           "BepInEx.Core": "5.4.21",
           "HarmonyX": "2.9.0",
@@ -138,8 +138,8 @@
       },
       "Silksong.PrepatcherPlugin": {
         "type": "Transitive",
-        "resolved": "1.3.0",
-        "contentHash": "veKvjjFQZaHzOwe1YwiFxsjmPIpxOK1LFzPPZmqTlQAzss9MYPUyrsiV2+Ho9AtUukuT+6TLhFYCPXmQnIFfGg==",
+        "resolved": "1.4.0",
+        "contentHash": "LvPs6okxm1z53RWo32XA7S3GUYWCK2n950ab7XOjp03m2Hcmus1q5tN5NCX3h0cN+k8yzM6C3BevF0SScNyDwQ==",
         "dependencies": {
           "BepInEx.Core": "5.4.21",
           "HarmonyX": "2.9.0",
